@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的AI智能助手</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f0f4f8;
+            padding: 40px 15px;
+        }
+        .container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+        }
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 15px 0;
+        }
+        button {
+            padding: 12px 25px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+        }
+        #answer {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>我的AI智能助手</h1>
+        <p>欢迎使用我的第一个AI网页！</p>
+        <input id="question" placeholder="请输入你的问题">
+        <button onclick="ask()">提交问题</button>
+        <p id="answer"></p>
+    </div>
+
+    <script>
+        function ask() {
+            const question = document.getElementById("question").value;
+            document.getElementById("answer").textContent =
+                question.trim()
+                ? "你提出的问题是：" + question + "。这是我的第一个智能助手网页！"
+                : "请先输入问题。";
+        }
+    </script>
+</body>
+</html>
